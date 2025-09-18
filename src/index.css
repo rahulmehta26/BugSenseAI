@@ -1,1 +1,44 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-mono: "JetBrains Mono", "Fira Code", "Consolas", "Monaco", "Courier New", monospace;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-terminal-bg: #0a0a0a;
+  --color-terminal-panel: #1a1a1a;
+  --color-terminal-border: #333333;
+  --color-terminal-text: #e0e0e0;
+  --color-terminal-dim: #888888;
+
+  --color-neon-green: #00ff88;
+  --color-neon-teal: #00d4aa;
+  --color-neon-blue: #14b8a6;
+  --color-neon-glow: #00ff8844;
+
+  --box-shadow-neon: 0 0 20px rgba(0, 255, 136, 0.3);
+  --box-shadow-neon-lg: 0 0 40px rgba(0, 255, 136, 0.4);
+  --box-shadow-terminal: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+  --animation-glow: glow 1s ease-in-out infinite alternate;
+  --animation-fadeInUp: fadeInUp 0.3s ease-out;
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: var(--box-shadow-neon);
+  }
+  100% {
+    box-shadow: var(--box-shadow-neon-lg);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
